@@ -49,6 +49,13 @@ not round-trip. Read [the implementation](transliterate.ts),
 [known limitations](../extension/docs/limitations.md), and
 [example review instructions](transliteration-examples.md).
 
+Rohingyalish → Hanifi follows the conventions of Voice Collect readers, measured
+on 2,782 sentences they typed in Hanifi, and uses a small word list
+(`WORD_LIST` at the bottom of [transliterate.ts](transliterate.ts)) for words
+they spell differently from the letter rules. Two things the rules can't
+decide yet: kinna ya versus ya, where the readers are split, and tana versus
+harbahay, which Rohingyalish writes with the same accent.
+
 The extension's unit suite tests this engine and its integration with webpage
 conversion. Run `npm test` from the repository root. Examples marked
 `engine-snapshot` record existing behavior; they are not reviewed linguistic
